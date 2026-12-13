@@ -2,7 +2,7 @@
 
 ![Screen video auf application](public/preview.gif)
 
-Made by [Christian Cito](https://chrcit.com) / [Arthouse](https://madebyarthouse.com) in collaboration with [Momentum Institut](https://momentum-institut.at).
+Made by [Arthouse](https://madebyarthouse.com) in collaboration with [Momentum Institut](https://momentum-institut.at).
 
 Application for analysing and visualizing data from the political questionnaire [wahlkabine.at](https://wahlkabine.at).
 

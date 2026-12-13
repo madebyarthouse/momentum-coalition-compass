@@ -352,15 +352,6 @@ const Credits = ({ className }: { className?: string }) => {
         entwickelt von{" "}
         <a
           className="underline font-semibold"
-          href="https://chrcit.com"
-          target="_blank"
-          rel="noopener"
-        >
-          Christian Cito
-        </a>{" "}
-        /{" "}
-        <a
-          className="underline font-semibold"
           href="https://madebyarthouse.com"
           target="_blank"
           rel="noopener"

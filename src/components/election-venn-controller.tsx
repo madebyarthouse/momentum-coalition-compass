@@ -138,15 +138,6 @@ export const ElectionVennController = ({
             Entwickelt in Kooperation mit{" "}
             <a
               className="underline font-semibold"
-              href="https://chrcit.com"
-              target="_blank"
-              rel="noopener"
-            >
-              Christian Cito
-            </a>{" "}
-            /{" "}
-            <a
-              className="underline font-semibold"
               href="https://madebyarthouse.com"
               target="_blank"
               rel="noopener"
